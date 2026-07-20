@@ -2,10 +2,10 @@
     "version": "0.2.0",
     "configurations": [
         {
-            "name": "Run sample1.py",
+            "name": "Run py_program.py",
             "type": "debugpy",
             "request": "launch",
-            "program": "${workspaceFolder}/sample1.py",
+            "program": "${workspaceFolder}/py_program.py",
             "python": "${workspaceFolder}/.venv/Scripts/python.exe",
             "console": "integratedTerminal",
             "envFile": "${workspaceFolder}/.env"
